@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dr. Maya Reynolds, PsyD – Anxiety & Trauma Therapy Website
 
-## Getting Started
+This is a modern, responsive therapy website built for Dr. Maya Reynolds, PsyD, a Licensed Clinical Psychologist based in Santa Monica, California.
 
-First, run the development server:
+The website reflects her clinical focus on anxiety, trauma, panic, burnout, and perfectionism among high-achieving adults.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌿 About the Practice
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Dr. Maya Reynolds offers:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Anxiety & Panic Therapy
+- Trauma & EMDR Therapy
+- Burnout & Perfectionism Support
 
-## Learn More
+Services are available:
 
-To learn more about Next.js, take a look at the following resources:
+- In-person at 123th Street 45 W, Santa Monica, CA 90401
+- Secure telehealth sessions throughout California
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The website emphasizes clarity, warmth, professionalism, and a grounded therapeutic tone aligned with her practice philosophy.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## ✨ Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Fully responsive (Desktop, Tablet, Mobile)
+- SEO-optimized homepage
+- Location-based keyword integration (Santa Monica, CA)
+- Evidence-based modalities highlighted (CBT, EMDR, mindfulness, body-oriented techniques)
+- Custom “Our Office” section showcasing practice space
+- Consistent color palette and typography system
+- Clean, accessible user interface
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🖥 Tech Stack
+
+- Next.js
+- Tailwind CSS
+- Deployed on Vercel
+
+---
+
+## 🔗 Live Website
+
+https://maya-therapy-website-sigma.vercel.app/
+
+---
+
+## 📌 Project Structure
+
+- `/app` – Application routing and layout
+- `/components` – Modular homepage sections
+- `/public` – Images and static assets
+- `globals.css` – Global styles and theme
+
+---
+
+## 🎯 Design Approach
+
+The design focuses on:
+
+- Calm, grounded visual hierarchy
+- Structured yet warm typography
+- Clear calls to action
+- Professional trust-building elements
+- Mobile-first responsiveness
+
+The content and messaging are aligned with Dr. Reynolds’ therapeutic approach and client population.
+
+---
+
+© Dr. Maya Reynolds, PsyD
+Licensed Clinical Psychologist
+Santa Monica, California
