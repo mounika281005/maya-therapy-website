@@ -1,0 +1,11 @@
+@import "tailwindcss";@import "tailwindcss";
+
+/* Headings use Playfair */
+h1, h2, h3, h4 {
+  font-family: var(--font-playfair);
+}
+
+/* Body uses Inter */
+body {
+  font-family: var(--font-inter);
+}
